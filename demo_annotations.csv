@@ -1,0 +1,41 @@
+url,event_country,industry,company,topic,sentiment,label_origin
+https://publisher-1.example.com/articles/001,US,Technology,Aster Compute,AI chips,positive,synthetic_fixture
+https://publisher-2.example.com/articles/002,IN,Technology,Aster Compute,AI chips,neutral,synthetic_fixture
+https://publisher-3.example.com/articles/003,DE,Automotive,Novara Mobility,EV batteries,positive,synthetic_fixture
+https://publisher-4.example.com/articles/004,JP,Automotive,Novara Mobility,EV batteries,negative,synthetic_fixture
+https://publisher-5.example.com/articles/005,GB,Finance,CedarPay,Digital payments,neutral,synthetic_fixture
+https://publisher-1.example.com/articles/006,IN,Finance,CedarPay,Digital payments,positive,synthetic_fixture
+https://publisher-2.example.com/articles/007,DE,Energy,Solmere Energy,Renewables,positive,synthetic_fixture
+https://publisher-3.example.com/articles/008,US,Energy,Solmere Energy,Renewables,negative,synthetic_fixture
+https://publisher-4.example.com/articles/009,JP,Healthcare,Verdant Health,Digital health,neutral,synthetic_fixture
+https://publisher-5.example.com/articles/010,GB,Healthcare,Verdant Health,Digital health,positive,synthetic_fixture
+https://publisher-1.example.com/articles/011,IN,Technology,Lattice Cloud,Cloud computing,neutral,synthetic_fixture
+https://publisher-2.example.com/articles/012,US,Technology,Lattice Cloud,Cloud computing,negative,synthetic_fixture
+https://publisher-3.example.com/articles/013,DE,Finance,Harbor Ledger,Digital payments,neutral,synthetic_fixture
+https://publisher-4.example.com/articles/014,JP,Energy,Solmere Energy,Renewables,neutral,synthetic_fixture
+https://publisher-5.example.com/articles/015,US,Technology,Aster Compute,AI chips,positive,synthetic_fixture
+https://publisher-1.example.com/articles/016,IN,Technology,Aster Compute,AI chips,positive,synthetic_fixture
+https://publisher-2.example.com/articles/017,JP,Technology,Aster Compute,AI chips,neutral,synthetic_fixture
+https://publisher-3.example.com/articles/018,DE,Technology,Aster Compute,AI chips,negative,synthetic_fixture
+https://publisher-4.example.com/articles/019,US,Technology,Aster Compute,AI chips,positive,synthetic_fixture
+https://publisher-5.example.com/articles/020,GB,Technology,Aster Compute,AI chips,neutral,synthetic_fixture
+https://publisher-1.example.com/articles/021,IN,Technology,Aster Compute,AI chips,positive,synthetic_fixture
+https://publisher-2.example.com/articles/022,DE,Automotive,Novara Mobility,EV batteries,negative,synthetic_fixture
+https://publisher-3.example.com/articles/023,JP,Automotive,Novara Mobility,EV batteries,positive,synthetic_fixture
+https://publisher-4.example.com/articles/024,GB,Automotive,Novara Mobility,EV batteries,negative,synthetic_fixture
+https://publisher-5.example.com/articles/025,IN,Automotive,Novara Mobility,EV batteries,neutral,synthetic_fixture
+https://publisher-1.example.com/articles/026,IN,Finance,CedarPay,Digital payments,positive,synthetic_fixture
+https://publisher-2.example.com/articles/027,GB,Finance,CedarPay,Digital payments,negative,synthetic_fixture
+https://publisher-3.example.com/articles/028,US,Finance,CedarPay,Digital payments,neutral,synthetic_fixture
+https://publisher-4.example.com/articles/029,DE,Energy,Solmere Energy,Renewables,positive,synthetic_fixture
+https://publisher-5.example.com/articles/030,IN,Energy,Solmere Energy,Renewables,positive,synthetic_fixture
+https://publisher-1.example.com/articles/031,JP,Energy,Solmere Energy,Renewables,negative,synthetic_fixture
+https://publisher-2.example.com/articles/032,US,Technology,Lattice Cloud,Cloud computing,negative,synthetic_fixture
+https://publisher-3.example.com/articles/033,US,Technology,Lattice Cloud,Cloud computing,positive,synthetic_fixture
+https://publisher-4.example.com/articles/034,DE,Technology,Lattice Cloud,Cloud computing,neutral,synthetic_fixture
+https://publisher-5.example.com/articles/035,IN,Healthcare,Verdant Health,Digital health,positive,synthetic_fixture
+https://publisher-1.example.com/articles/036,GB,Healthcare,Verdant Health,Digital health,negative,synthetic_fixture
+https://publisher-2.example.com/articles/037,JP,Healthcare,Verdant Health,Digital health,neutral,synthetic_fixture
+https://publisher-3.example.com/articles/038,DE,Finance,Harbor Ledger,Digital payments,positive,synthetic_fixture
+https://publisher-4.example.com/articles/039,US,Finance,Harbor Ledger,Digital payments,neutral,synthetic_fixture
+https://publisher-5.example.com/articles/040,IN,Energy,Solmere Energy,Renewables,positive,synthetic_fixture

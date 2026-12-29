@@ -1,0 +1,3 @@
+record_id,provider,publisher,source_country,published_at,language,title,description,url,reject_reason
+r051,mock_api_b,Mock Publisher 1,GB,2026-12-04T10:00:00Z,en,,The fictional company reports completion of a pilot manufacturing line.,https://invalid.example.com/no-title,missing title
+r052,mock_rss,Mock Publisher 2,US,unknown,en,Aster Compute evaluates Indian partnership,The fictional company is exploring a possible distribution agreement.,https://invalid.example.com/no-date,Invalid isoformat string: 'unknown'

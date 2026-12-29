@@ -1,0 +1,136 @@
+{
+  "data_origin": "Fictional test fixtures. Not current or real news. Sentiment is manually assigned.",
+  "raw_records": 52,
+  "duplicate_records": 10,
+  "rejected_records": 2,
+  "unique_articles": 40,
+  "duplicate_rate_pct": 19.23,
+  "industry_counts": [
+    {
+      "industry": "Technology",
+      "articles": 14
+    },
+    {
+      "industry": "Finance",
+      "articles": 8
+    },
+    {
+      "industry": "Energy",
+      "articles": 7
+    },
+    {
+      "industry": "Automotive",
+      "articles": 6
+    },
+    {
+      "industry": "Healthcare",
+      "articles": 5
+    }
+  ],
+  "country_counts": [
+    {
+      "event_country": "IN",
+      "articles": 10
+    },
+    {
+      "event_country": "US",
+      "articles": 9
+    },
+    {
+      "event_country": "DE",
+      "articles": 8
+    },
+    {
+      "event_country": "JP",
+      "articles": 7
+    },
+    {
+      "event_country": "GB",
+      "articles": 6
+    }
+  ],
+  "sentiment_counts": [
+    {
+      "sentiment": "positive",
+      "articles": 17
+    },
+    {
+      "sentiment": "neutral",
+      "articles": 13
+    },
+    {
+      "sentiment": "negative",
+      "articles": 10
+    }
+  ],
+  "company_trends": [
+    {
+      "company": "Aster Compute",
+      "previous_7_days": 2,
+      "latest_7_days": 7,
+      "growth_pct": 250.0
+    },
+    {
+      "company": "Novara Mobility",
+      "previous_7_days": 2,
+      "latest_7_days": 4,
+      "growth_pct": 100.0
+    },
+    {
+      "company": "Solmere Energy",
+      "previous_7_days": 3,
+      "latest_7_days": 4,
+      "growth_pct": 33.3
+    },
+    {
+      "company": "CedarPay",
+      "previous_7_days": 2,
+      "latest_7_days": 3,
+      "growth_pct": 50.0
+    },
+    {
+      "company": "Lattice Cloud",
+      "previous_7_days": 2,
+      "latest_7_days": 3,
+      "growth_pct": 50.0
+    },
+    {
+      "company": "Verdant Health",
+      "previous_7_days": 2,
+      "latest_7_days": 3,
+      "growth_pct": 50.0
+    },
+    {
+      "company": "Harbor Ledger",
+      "previous_7_days": 1,
+      "latest_7_days": 2,
+      "growth_pct": 100.0
+    }
+  ],
+  "topic_counts": [
+    {
+      "topic": "AI chips",
+      "articles": 9
+    },
+    {
+      "topic": "Digital payments",
+      "articles": 8
+    },
+    {
+      "topic": "Renewables",
+      "articles": 7
+    },
+    {
+      "topic": "EV batteries",
+      "articles": 6
+    },
+    {
+      "topic": "Cloud computing",
+      "articles": 5
+    },
+    {
+      "topic": "Digital health",
+      "articles": 5
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="780" viewBox="0 0 1320 780" role="img" aria-labelledby="title desc">
+  <title id="title">Global News Intelligence demo architecture</title>
+  <desc id="desc">The working offline flow generates synthetic raw and annotation CSV files, analyzes them, and produces cleaned and rejected CSV files plus JSON metrics. A separate optional live connector saves API and RSS responses to a bronze folder but does not feed the offline analyzer. DuckDB SQL is an optional analysis path.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526477"/></marker>
+    <style>
+      .bg{fill:#f7f9fc}.panel{fill:#fff;stroke:#d9e2ec;stroke-width:2}.box{fill:#fff;stroke:#bfd0df;stroke-width:2}.source{fill:#e8f4ff;stroke:#80b8e7}.step{fill:#eaf7f1;stroke:#83c9a3}.out{fill:#fff4e4;stroke:#e5b666}.side{fill:#f2edfc;stroke:#b4a1dc}.title{font:700 28px Arial,sans-serif;fill:#19324a}.heading{font:700 19px Arial,sans-serif;fill:#19324a}.label{font:700 17px Arial,sans-serif;fill:#1f3549}.small{font:14px Arial,sans-serif;fill:#526477}.tag{font:700 13px Arial,sans-serif;fill:#47708f;letter-spacing:.8px}.line{stroke:#526477;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.dash{stroke:#8d78b9;stroke-width:2.5;stroke-dasharray:8 7;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1320" height="780"/>
+  <text class="title" x="50" y="50">Global News Intelligence Demo</text>
+  <text class="small" x="50" y="78">Implemented offline ETL and analytics, with a separate optional live-ingestion prototype</text>
+  <rect class="panel" x="34" y="105" width="1252" height="440" rx="18"/>
+  <text class="tag" x="60" y="140">WORKING OFFLINE DEMO</text>
+
+  <rect class="source" x="60" y="175" width="215" height="100" rx="12"/>
+  <text class="label" x="80" y="207">create_demo.py</text>
+  <text class="small" x="80" y="232">Creates fictional articles</text>
+  <text class="small" x="80" y="253">and manual fixture labels</text>
+
+  <rect class="box" x="345" y="163" width="230" height="55" rx="10"/>
+  <text class="label" x="363" y="190">raw_articles.csv</text>
+  <text class="small" x="363" y="209">52 rows</text>
+  <rect class="box" x="345" y="237" width="230" height="55" rx="10"/>
+  <text class="label" x="363" y="264">demo_annotations.csv</text>
+  <text class="small" x="363" y="283">40 preassigned labels</text>
+  <path class="line" d="M275 213 H315 V190 H345"/>
+  <path class="line" d="M275 237 H315 V264 H345"/>
+
+  <rect class="step" x="645" y="175" width="265" height="148" rx="12"/>
+  <text class="label" x="665" y="207">analyze_demo.py</text>
+  <text class="small" x="665" y="234">Validate date, title, URL</text>
+  <text class="small" x="665" y="257">Canonicalize and deduplicate</text>
+  <text class="small" x="665" y="280">Join fixture labels by URL</text>
+  <text class="small" x="665" y="303">Query in-memory SQLite</text>
+  <path class="line" d="M575 190 H615 V215 H645"/>
+  <path class="line" d="M575 264 H615 V283 H645"/>
+
+  <rect class="out" x="990" y="158" width="265" height="60" rx="10"/>
+  <text class="label" x="1008" y="184">clean_articles.csv</text>
+  <text class="small" x="1008" y="205">40 unique articles</text>
+  <rect class="out" x="990" y="239" width="265" height="60" rx="10"/>
+  <text class="label" x="1008" y="265">rejected_articles.csv</text>
+  <text class="small" x="1008" y="286">2 invalid rows</text>
+  <rect class="out" x="990" y="320" width="265" height="60" rx="10"/>
+  <text class="label" x="1008" y="346">metrics.json</text>
+  <text class="small" x="1008" y="367">Counts and company trends</text>
+  <path class="line" d="M910 212 H950 V188 H990"/>
+  <path class="line" d="M910 248 H990"/>
+  <path class="line" d="M910 285 H950 V350 H990"/>
+
+  <rect class="side" x="345" y="360" width="565" height="132" rx="12"/>
+  <text class="label" x="365" y="391">analytics.sql — optional DuckDB path</text>
+  <text class="small" x="365" y="420">Reads clean_articles.csv for grouping and trend queries</text>
+  <text class="small" x="365" y="447">Can export clean_articles.parquet; not run by Python script</text>
+  <path class="dash" d="M1122 218 V414 H910"/>
+
+  <rect class="panel" x="34" y="570" width="1252" height="173" rx="18"/>
+  <text class="tag" x="60" y="605">SEPARATE OPTIONAL LIVE-INGESTION EXAMPLE</text>
+  <rect class="source" x="60" y="626" width="290" height="80" rx="12"/>
+  <text class="label" x="80" y="656">GNews / NewsAPI / RSS</text>
+  <text class="small" x="80" y="681">Keys or feed URL + network</text>
+  <rect class="step" x="445" y="626" width="320" height="80" rx="12"/>
+  <text class="label" x="465" y="656">live_ingestion_example.py</text>
+  <text class="small" x="465" y="681">Fetches and saves each response</text>
+  <rect class="side" x="870" y="626" width="385" height="80" rx="12"/>
+  <text class="label" x="890" y="656">data/bronze/</text>
+  <text class="small" x="890" y="681">Raw JSON/XML + metadata sidecar</text>
+  <path class="line" d="M350 666 H445"/>
+  <path class="line" d="M765 666 H870"/>
+  <text class="small" x="798" y="611">No implemented link to offline CSV pipeline</text>
+</svg>
